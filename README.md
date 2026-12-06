@@ -119,6 +119,9 @@ A mobile video creation app for KOCs, KOLs, and sellers who want product videos 
 
 > **Choose a template → Follow the shooting guide → Upload clips → Generate videos → Export & publish**
 
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+
 <details>
 <summary><b>Highlights</b></summary>
 <br/>
@@ -234,11 +237,11 @@ A mobile video creation app for KOCs, KOLs, and sellers who want product videos 
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=js,ts,go,rust,py,cpp,cs&perline=7" />
+<img src="https://skillicons.dev/icons?i=js,ts,dart,go,rust,py,cpp,cs&perline=8" />
 
 **Frameworks, Infrastructure & Tools**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,electron,redux,graphql,apollo,postgres,mongodb,docker,cloudflare,aws,firebase,githubactions,figma,vitest,jest,selenium&perline=9" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,flutter,electron,redux,graphql,apollo,postgres,mongodb,docker,cloudflare,aws,firebase,githubactions,figma,vitest,jest,selenium&perline=9" />
 
 <sub>Also: React Native · Expo · Zustand · Caddy · Playwright · n8n · ffmpeg · Storybook · TipTap · Claude · Gemini</sub>
 
