@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D2301F,100:FFC63D&height=200&section=header&text=Quoc%20Huy%20Bui&fontSize=56&fontColor=ffffff&desc=Software%20Engineer%20%C2%B7%20Frontend%20Lead%20%C2%B7%20Indie%20Founder&descAlignY=62&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D2301F,100:FFC63D&height=200&section=header&text=Quoc%20Huy%20Bui&fontSize=56&fontColor=ffffff&desc=Software%20Engineer%20%C2%B7%20Frontend%20Lead%20%C2%B7%20Indie%20Founder&descAlignY=62" width="100%" />
 
 <div align="center">
 
