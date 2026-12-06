@@ -235,7 +235,7 @@ A mobile video creation app for KOCs, KOLs, and sellers who want product videos 
 
 ## 🎓 Education
 
-**University of Information Technology** · Information Systems · GPA **8.0**
+**University of Information Technology** · Engineer’s Degree (Kỹ sư) · Information Systems · GPA **8.0**
 
 ---
 
