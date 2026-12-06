@@ -115,6 +115,10 @@ A macOS desktop app that runs a shop's social media marketing with AI. It runs o
 ### <img src="https://fivecutpro.com/_next/image?url=%2Flogo.png&w=384&q=75" width="26" /> Five Cut Pro
 `Founder` · [fivecutpro.com](https://fivecutpro.com/)
 
+<a href="https://fivecutpro.com"><img src="https://fivecutpro.com/og.png" width="100%" /></a>
+
+<a href="https://apps.apple.com/app/id6811012922"><img src="https://img.shields.io/badge/App%20Store-Download-000000?style=for-the-badge&logo=apple&logoColor=white" /></a>
+
 A mobile video creation app for KOCs, KOLs, and sellers who want product videos fast, without complicated editing. Ready-made templates and step-by-step shooting guides help users capture the right footage, then the app turns the clips into short-form sales videos ready for TikTok.
 
 > **Choose a template → Follow the shooting guide → Upload clips → Generate videos → Export & publish**
