@@ -24,6 +24,10 @@ Outside my day job, I design, build, and run my own products end to end, from UX
 **Founder**  
 🌐 [oiday.vn](https://oiday.vn)
 
+<img src="https://oiday.vn/design/v3/app-icon/oi-quan-ios-180.png" width="80" />
+
+<img src="https://oiday.vn/vh/og.jpg?v=1" width="600" />
+
 A free platform for small Vietnamese restaurants and cafés. Diners scan the QR code on the table to order from their own phone: no app, no account. The kitchen gets the order at once, and the table pays by bank-transfer QR or cash. Live in production with real restaurants.
 
 ### Highlights
@@ -46,6 +50,10 @@ Go • Rust • Next.js 15 • TypeScript • PostgreSQL • Docker • Caddy �
 ## Ơi Đây Marketing Agent
 **Founder**  
 🌐 [marketing-ai.oiday.vn](https://marketing-ai.oiday.vn)
+
+<img src="https://marketing-ai.oiday.vn/img/icon.png" width="80" />
+
+<img src="https://marketing-ai.oiday.vn/img/og-2026-12-06.png" width="600" />
 
 A macOS desktop app that runs a shop's social media marketing with AI. It runs on the owner's machine and uses the owner's own AI account, so no third-party server holds their accounts.
 
