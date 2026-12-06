@@ -142,7 +142,6 @@ A mobile video creation app for KOCs, KOLs, and sellers who want product videos 
 |---|---|---|
 | Oct 2026 – Present | **Full Color Games** · Remote (USA) | Full-stack Engineer |
 | Apr 2026 – Present | **Neovate Pte. Ltd** · Remote (Singapore) | Frontend Developer |
-| Dec 2025 – Present | **Vietnam Silicon** · Onsite | Frontend Engineer |
 | Dec 2024 – Dec 2025 | **CDEX** · Onsite | Software Engineer → Frontend Team Lead |
 | Oct 2023 – Oct 2025 | **ZZP** | Software Engineer / Frontend Lead |
 | May 2022 – Oct 2023 | **Hopee Software** · Onsite | Frontend Developer |
@@ -160,21 +159,6 @@ A mobile video creation app for KOCs, KOLs, and sellers who want product videos 
 <br/>
 
 - Frontend development and product engineering for a Singapore-based product company
-
-</details>
-
-<details>
-<summary><b>Vietnam Silicon</b> · Digital transformation platform for Agriculture AI systems</summary>
-<br/>
-
-- Set up the project structure and frontend coding standards
-- Designed a scalable frontend architecture for the **HRMS platform**
-- Built reusable component systems with **Shadcn UI**
-- Improved performance, maintainability, and code quality
-- Added **unit testing with Vitest**
-- Worked with backend teams on **Python & Frappe HRMS integration**
-
-`ReactJS` `Python` `Frappe HRMS` `Shadcn UI` `Vitest`
 
 </details>
 
