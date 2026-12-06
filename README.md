@@ -137,11 +137,20 @@ A mobile video creation app for KOCs, KOLs, and sellers who want product videos 
 
 | When | Company | Role |
 |---|---|---|
+| Oct 2026 – Present | **Full Color Games** · Remote (USA) | Full-stack Engineer |
 | Apr 2026 – Present | **Neovate Pte. Ltd** · Remote (Singapore) | Frontend Developer |
 | Dec 2025 – Present | **Vietnam Silicon** · Onsite | Frontend Engineer |
 | Dec 2024 – Dec 2025 | **CDEX** · Onsite | Software Engineer → Frontend Team Lead |
 | Oct 2023 – Oct 2025 | **ZZP** | Software Engineer / Frontend Lead |
 | May 2022 – Oct 2023 | **Hopee Software** · Onsite | Frontend Developer |
+
+<details>
+<summary><b>Full Color Games</b> · Full-stack Engineer</summary>
+<br/>
+
+- Full-stack engineering for a US-based game company, working remotely
+
+</details>
 
 <details>
 <summary><b>Neovate Pte. Ltd</b> · Frontend Developer</summary>
